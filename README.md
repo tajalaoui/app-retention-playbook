@@ -20,3 +20,7 @@ The skill is in [`skills/app-retention-playbook`](skills/app-retention-playbook)
 ## Limits
 
 The research and regulation notes were checked in December 2026 and may be out of date. This is not legal advice.
+
+## License
+
+[MIT](LICENSE)
