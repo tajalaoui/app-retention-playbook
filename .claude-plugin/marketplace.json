@@ -1,0 +1,15 @@
+{
+  "name": "app-retention-playbook",
+  "description": "Evidence-based app onboarding and retention guidance.",
+  "owner": {
+    "name": "tajalaoui",
+    "url": "https://github.com/tajalaoui"
+  },
+  "plugins": [
+    {
+      "name": "app-retention-playbook",
+      "description": "Evidence-based, regulation-aware design of onboarding, retention, habit loops, gamification, notifications and paywall timing for any web or mobile app, including kids and education products. Use whenever the user wants better retention, activation, onboarding, daily return, streaks, reminders or a stickier app, whether auditing a codebase, designing a feature or asking what the research says, even if they never say engagement.",
+      "source": "./"
+    }
+  ]
+}
