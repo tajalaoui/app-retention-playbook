@@ -1,6 +1,17 @@
 # Onboarding and Time to First Value: What the Evidence Actually Supports
 
-Prepared December 5, 2026. Companion to `references/engagement-research.md` and `references/engagement-playbook.md` (section 4.10 turns this report into rules).
+Prepared December 5, 2026. Companion to [references/engagement-research.md](engagement-research.md) and [references/engagement-playbook.md](engagement-playbook.md) (section 4.10 turns this report into rules).
+
+## Contents
+
+- [TL;DR](#tldr)
+- [Evidence grades used](#evidence-grades-used)
+- [1. Findings](#1-findings)
+- [2. What is weak or overstated](#2-what-is-weak-or-overstated)
+- [3. Onboarding blueprint (any consumer app)](#3-onboarding-blueprint-any-consumer-app)
+- [4. Applying it by app type](#4-applying-it-by-app-type)
+- [5. Measurement](#5-measurement)
+- [Sources](#sources)
 
 ## TL;DR
 
@@ -116,6 +127,7 @@ B2B variant: replace steps 1 to 4 with "first real result with sample data or a 
 ## 4. Applying it by app type
 
 ### Daily puzzle or practice app
+
 - Open straight into today's set; first puzzle has a one-line hint.
 - Ask only difficulty level (or infer it from the first puzzle).
 - After the first set: result screen, "save your streak" account prompt, "When do you want your daily set?" plan, reminder offer.
@@ -123,6 +135,7 @@ B2B variant: replace steps 1 to 4 with "first real result with sample data or a 
 - Activation event: first daily set completed. Track TTFV and day-1.
 
 ### Kids learning app
+
 - Parent-first: parent account, consent, child profile (first name or nickname and level only), parent goal.
 - Neutral age screen if any child may self-register; prefer parent-created profiles.
 - Child's first experience: one short lesson with immediate success, no forms, no notifications.
@@ -130,18 +143,21 @@ B2B variant: replace steps 1 to 4 with "first real result with sample data or a 
 - Activation: first lesson completed and parent views the first summary.
 
 ### Survey or insight app
+
 - First question answerable without an account; reveal "how others answered" immediately.
 - Then ask for city or age band ("see how people like you answered"): a question with visible value.
 - Account to save answers and get the weekly digest; consent and data-use explanation in plain language at this step.
 - Activation: first answer plus first reveal viewed; retained users likely need several days of answers, so measure 7-day answer count.
 
 ### B2B tool (projects, invoicing, listings)
+
 - First real result fast: a sample project or invoice already filled, editable.
 - Short form; company details later.
 - Onboarding checklist that starts with real completed steps.
 - Activation: first real object created (project, invoice, listing).
 
 ### High-stakes service (visa, legal, finance)
+
 - Eligibility or requirements check before any account; show the personalized checklist as the first value.
 - Account to save the checklist and get deadline reminders, with the plan question ("When is your appointment?").
 - No gamification; trust and clarity first.
@@ -155,27 +171,27 @@ B2B variant: replace steps 1 to 4 with "first real result with sample data or a 
 
 ## Sources
 
-- Retention benchmarks (OneSignal and AppsFlyer figures): https://getstream.io/blog/user-retention/
-- Retention benchmarks compilation: https://phiture.com/mobilegrowthstack/managing-retention-rate-benchmarks-and-expectations/
-- Duolingo delayed sign-up (First Round Review): https://review.firstround.com/the-tenets-of-a-b-testing-from-duolingos-master-growth-hacker
-- Baymard, forced account creation and form fields: https://baymard.com/blog/reduce-cart-abandonment
-- Baymard, checkout UX benchmark: https://baymard.com/checkout-usability/benchmark
-- Andersen et al., tutorials study (CHI 2012): https://grail.cs.washington.edu/projects/game-abtesting/chi2012/chi2012.pdf
-- Nielsen Norman Group, mobile tutorials study: https://www.nngroup.com/articles/mobile-tutorials/
-- Nielsen Norman Group, mobile app onboarding: https://www.nngroup.com/articles/mobile-app-onboarding/
-- Expedia form field (ZDNet via reader): https://hn.jakechampion.name/reader/http://www.zdnet.com/expedia-on-how-one-extra-data-field-can-cost-12m-3040153863/
-- Everlove onboarding experiment (RevenueCat): https://www.revenuecat.com/blog/growth/everlove-onboarding-experiment
-- Commitment and personalization nudges (ECIS 2019): https://aisel.aisnet.org/ecis2019_rp/125
-- Norton, Mochon and Ariely, IKEA effect: https://dash.harvard.edu/handle/1/12136084
-- Nunes and Drèze, endowed progress: https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html
-- Gollwitzer and Sheeran, implementation intentions meta-analysis: https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f
-- Duolingo retention lead interview (Lenny's Newsletter): https://www.lennysnewsletter.com/p/behind-the-product-duolingo-streaks
-- OneSignal, push permission strategy: https://documentation.onesignal.com/docs/en/prompt-for-push-permissions
-- Airship, soft ask (NHL case): https://www.airship.com/blog/mobile-app-marketing-how-to-series-getting-the-opt-in
-- WebKit, web push for Home Screen web apps: https://webkit.org/?p=13878
-- Apple, sending web push in web apps: https://developer.apple.com/documentation/usernotifications/sending-web-push-notifications-in-web-apps-and-browsers
-- web.dev, installation prompt: https://web.dev/learn/pwa/installation-prompt
-- web.dev, Rakuten 24 case study: https://web.dev/case-studies/rakuten-24
-- Facebook activation metric method: https://echai.ventures/startingup/r/facebook-s-aha-moment-was-simpler-than-you-think--f-r009
-- COPPA amended rule: https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule
-- COPPA rule text (neutral age collection): https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312
+- [Retention benchmarks (OneSignal and AppsFlyer figures)](https://getstream.io/blog/user-retention/)
+- [Retention benchmarks compilation](https://phiture.com/mobilegrowthstack/managing-retention-rate-benchmarks-and-expectations/)
+- [Duolingo delayed sign-up (First Round Review)](https://review.firstround.com/the-tenets-of-a-b-testing-from-duolingos-master-growth-hacker)
+- [Baymard, forced account creation and form fields](https://baymard.com/blog/reduce-cart-abandonment)
+- [Baymard, checkout UX benchmark](https://baymard.com/checkout-usability/benchmark)
+- [Andersen et al., tutorials study (CHI 2012)](https://grail.cs.washington.edu/projects/game-abtesting/chi2012/chi2012.pdf)
+- [Nielsen Norman Group, mobile tutorials study](https://www.nngroup.com/articles/mobile-tutorials/)
+- [Nielsen Norman Group, mobile app onboarding](https://www.nngroup.com/articles/mobile-app-onboarding/)
+- [Expedia form field (ZDNet via reader)](https://hn.jakechampion.name/reader/http://www.zdnet.com/expedia-on-how-one-extra-data-field-can-cost-12m-3040153863/)
+- [Everlove onboarding experiment (RevenueCat)](https://www.revenuecat.com/blog/growth/everlove-onboarding-experiment)
+- [Commitment and personalization nudges (ECIS 2019)](https://aisel.aisnet.org/ecis2019_rp/125)
+- [Norton, Mochon and Ariely, IKEA effect](https://dash.harvard.edu/handle/1/12136084)
+- [Nunes and Drèze, endowed progress](https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html)
+- [Gollwitzer and Sheeran, implementation intentions meta-analysis](https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f)
+- [Duolingo retention lead interview (Lenny's Newsletter)](https://www.lennysnewsletter.com/p/behind-the-product-duolingo-streaks)
+- [OneSignal, push permission strategy](https://documentation.onesignal.com/docs/en/prompt-for-push-permissions)
+- [Airship, soft ask (NHL case)](https://www.airship.com/blog/mobile-app-marketing-how-to-series-getting-the-opt-in)
+- [WebKit, web push for Home Screen web apps](https://webkit.org/?p=13878)
+- [Apple, sending web push in web apps](https://developer.apple.com/documentation/usernotifications/sending-web-push-notifications-in-web-apps-and-browsers)
+- [web.dev, installation prompt](https://web.dev/learn/pwa/installation-prompt)
+- [web.dev, Rakuten 24 case study](https://web.dev/case-studies/rakuten-24)
+- [Facebook activation metric method](https://echai.ventures/startingup/r/facebook-s-aha-moment-was-simpler-than-you-think--f-r009)
+- [COPPA amended rule](https://www.federalregister.gov/documents/2025/04/22/2025-05904/childrens-online-privacy-protection-rule)
+- [COPPA rule text (neutral age collection)](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312)

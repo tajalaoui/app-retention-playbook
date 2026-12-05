@@ -1,6 +1,15 @@
 # Engagement Psychology for Apps: What Three Popular Design Videos Get Right, Get Wrong, and What to Build
 
-Checked December 2026. Companion documents: `references/six-levers-report.md` (deep dive on the six-lever framework) and `references/engagement-playbook.md` (instructions for coding agents).
+Checked December 2026. Companion documents: [references/six-levers-report.md](six-levers-report.md) (deep dive on the six-lever framework) and [references/engagement-playbook.md](engagement-playbook.md) (instructions for coding agents).
+
+## Contents
+
+- [TL;DR](#tldr)
+- [1. Video breakdown](#1-video-breakdown)
+- [2. Wider research: what holds up](#2-wider-research-what-holds-up)
+- [3. Recommendations by app type](#3-recommendations-by-app-type)
+- [4. Caveats](#4-caveats)
+- [Sources](#sources)
 
 ## TL;DR
 
@@ -37,7 +46,7 @@ Sourcing limits apply to all three: no transcripts were accessible. Content is r
 
 - Published November 13, 2026; about 15 minutes; chapters confirmed from the video page.
 - Six-step framework in two phases: **get them in** (The Itch, The Lazy Thumb, The Paved Path) and **bring them back** (The Slot Machine, The Bottomless Pit, The Piggy Bank).
-- A branded restatement of Fogg's Behavior Model (phase 1) and Eyal's Hook Model (phase 2). Full analysis in `references/six-levers-report.md`.
+- A branded restatement of Fogg's Behavior Model (phase 1) and Eyal's Hook Model (phase 2). Full analysis in [references/six-levers-report.md](six-levers-report.md).
 
 ### Comparison
 
@@ -166,26 +175,26 @@ The "dopamine" and "slot machine" framing is hype. The substance: make the core 
 
 ## Sources
 
-- Video 1: https://www.youtube.com/watch?v=LXX_qOA5D8E
-- Video 2: https://www.youtube.com/watch?v=MVOpq3WRnbo
-- Video 3: https://www.youtube.com/watch?v=NHIq3HnokOI
-- Sailer and Homner, gamification meta-analysis: https://www.semanticscholar.org/paper/The-Gamification-of-Learning:-a-Meta-analysis-Sailer-Homner/be6769b967370c9852210e2fb7a34e499902f814
-- Deci, Koestner and Ryan, rewards meta-analysis: https://www.semanticscholar.org/paper/A-meta-analytic-review-of-experiments-examining-the-Deci-Koestner/8ad9801baea65b40fbbe6fc56e34b2b7be47d0ba
-- Johnson and Goldstein, defaults: https://www.scribd.com/doc/184023636/Do-Defaults-Save-Lives
-- Duolingo, streak changes: https://blog.duolingo.com/improving-the-streak
-- Duolingo retention lead interview: https://www.lennysnewsletter.com/p/behind-the-product-duolingo-streaks
-- Silverman and Barasch, broken streaks: https://www.colorado.edu/business/faculty-research/2023/04/19/or-track-how-broken-streaks-affect-consumer-decisions
-- Dai, Milkman and Riis, fresh start: https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf
-- Lally et al., habit formation: https://www.ucl.ac.uk/epidemiology-health-care/research/behavioural-science-health/research/healthy-habits/science-of-habits
-- Practice testing meta-analysis: https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/
-- Spaced and retrieval practice in mathematics: https://eric.ed.gov/?id=EJ1478558
-- Interleaving and spacing overview: https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551
-- Relative vs absolute leaderboards: https://hub.hku.hk/bitstream/10722/368255/1/content.pdf
-- Leaderboard position effects: https://www.emerald.com/insight/content/doi/10.1108/intr-12-2021-0897/full/html
-- Push notification frequency experiment: https://doaj.org/article/32f944560a3f4051b62e902b2300f23b
-- Pew Research, survey quality checks: https://www.pewresearch.org/methods/2020/02/18/two-common-checks-fail-to-catch-most-bogus-cases/
-- EU guidelines on minors (DSA): https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors
-- EU TikTok preliminary findings: https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
-- Digital Fairness Act (Parliament tracker): https://www.europarl.europa.eu/legislative-train/package-consumer-package/file-digital-fairness-act
-- Digital Fairness Act analysis: https://www.osborneclarke.com/insights/proposed-eu-digital-fairness-act-targets-addictive-design-dark-patterns-and-unfair
-- EU KIDS Act: https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en
+- [Video 1](https://www.youtube.com/watch?v=LXX_qOA5D8E)
+- [Video 2](https://www.youtube.com/watch?v=MVOpq3WRnbo)
+- [Video 3](https://www.youtube.com/watch?v=NHIq3HnokOI)
+- [Sailer and Homner, gamification meta-analysis](https://www.semanticscholar.org/paper/The-Gamification-of-Learning:-a-Meta-analysis-Sailer-Homner/be6769b967370c9852210e2fb7a34e499902f814)
+- [Deci, Koestner and Ryan, rewards meta-analysis](https://www.semanticscholar.org/paper/A-meta-analytic-review-of-experiments-examining-the-Deci-Koestner/8ad9801baea65b40fbbe6fc56e34b2b7be47d0ba)
+- [Johnson and Goldstein, defaults](https://www.scribd.com/doc/184023636/Do-Defaults-Save-Lives)
+- [Duolingo, streak changes](https://blog.duolingo.com/improving-the-streak)
+- [Duolingo retention lead interview](https://www.lennysnewsletter.com/p/behind-the-product-duolingo-streaks)
+- [Silverman and Barasch, broken streaks](https://www.colorado.edu/business/faculty-research/2023/04/19/or-track-how-broken-streaks-affect-consumer-decisions)
+- [Dai, Milkman and Riis, fresh start](https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf)
+- [Lally et al., habit formation](https://www.ucl.ac.uk/epidemiology-health-care/research/behavioural-science-health/research/healthy-habits/science-of-habits)
+- [Practice testing meta-analysis](https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/)
+- [Spaced and retrieval practice in mathematics](https://eric.ed.gov/?id=EJ1478558)
+- [Interleaving and spacing overview](https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551)
+- [Relative vs absolute leaderboards](https://hub.hku.hk/bitstream/10722/368255/1/content.pdf)
+- [Leaderboard position effects](https://www.emerald.com/insight/content/doi/10.1108/intr-12-2021-0897/full/html)
+- [Push notification frequency experiment](https://doaj.org/article/32f944560a3f4051b62e902b2300f23b)
+- [Pew Research, survey quality checks](https://www.pewresearch.org/methods/2020/02/18/two-common-checks-fail-to-catch-most-bogus-cases/)
+- [EU guidelines on minors (DSA)](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors)
+- [EU TikTok preliminary findings](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act)
+- [Digital Fairness Act (Parliament tracker)](https://www.europarl.europa.eu/legislative-train/package-consumer-package/file-digital-fairness-act)
+- [Digital Fairness Act analysis](https://www.osborneclarke.com/insights/proposed-eu-digital-fairness-act-targets-addictive-design-dark-patterns-and-unfair)
+- [EU KIDS Act](https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en)

@@ -2,11 +2,35 @@
 
 Project-agnostic guidance for improving retention, perceived quality and monetization in an existing codebase (checked December 2026).
 
-Contents: 0 How to use | 1 Project profiles | 2 Principles | 3 Six-lever audit | 4 Mechanic specs (4.1 streak, 4.2 rating, 4.3 leagues, 4.4 daily content, 4.5 share card, 4.6 insight reveal, 4.7 mastery and learning, 4.8 checklist, 4.9 re-engagement, 4.10 onboarding) | 5 Habit moment | 6 Monetization | 7 Measurement and architecture | 8 Compliance map | 9 Proposal template | 10 Anti-patterns | 11 Evidence notes
-
 Use it as constraints and decision rules, not as a feature list to build all at once.
 
 Default starting point: if the app has no measured activation event or its first session has not been reviewed against section 4.10, start there before adding any retention mechanic.
+
+## Contents
+
+- [0. How to use this document](#0-how-to-use-this-document)
+- [1. Project profiles](#1-project-profiles)
+- [2. Principles (every profile)](#2-principles-every-profile)
+- [3. Six-lever audit](#3-six-lever-audit)
+- [4. Mechanic specs (use only when the profile allows)](#4-mechanic-specs-use-only-when-the-profile-allows)
+  - [4.1 Forgiving streak (profile B only)](#41-forgiving-streak-profile-b-only)
+  - [4.2 Skill rating (profile B; profile A as private progress only)](#42-skill-rating-profile-b-profile-a-as-private-progress-only)
+  - [4.3 Relative leagues (profile B, adults only)](#43-relative-leagues-profile-b-adults-only)
+  - [4.4 Daily fixed content (profiles B, C)](#44-daily-fixed-content-profiles-b-c)
+  - [4.5 Share card and designed ending (profiles B, C)](#45-share-card-and-designed-ending-profiles-b-c)
+  - [4.6 Insight reveal with data-quality guardrails (profile C)](#46-insight-reveal-with-data-quality-guardrails-profile-c)
+  - [4.7 Mastery, retrieval and spacing (profile A; also profile B practice modes)](#47-mastery-retrieval-and-spacing-profile-a-also-profile-b-practice-modes)
+  - [4.8 Onboarding checklist (profiles B, C, D)](#48-onboarding-checklist-profiles-b-c-d)
+  - [4.9 Re-engagement (profiles B, C, D; parents only in A)](#49-re-engagement-profiles-b-c-d-parents-only-in-a)
+  - [4.10 Onboarding and first session (all profiles)](#410-onboarding-and-first-session-all-profiles)
+- [5. Habit expectations and the habit moment](#5-habit-expectations-and-the-habit-moment)
+- [6. Monetization rules](#6-monetization-rules)
+- [7. Measurement and architecture](#7-measurement-and-architecture)
+- [8. Compliance map (not legal advice; verify for each launch)](#8-compliance-map-not-legal-advice-verify-for-each-launch)
+- [9. Proposal template (required before coding)](#9-proposal-template-required-before-coding)
+- [10. Anti-patterns (reject)](#10-anti-patterns-reject)
+- [11. Evidence notes (what is verified, for copy and docs)](#11-evidence-notes-what-is-verified-for-copy-and-docs)
+- [Sources](#sources)
 
 ## 0. How to use this document
 
@@ -28,6 +52,7 @@ Follow in order. Do not skip to implementation.
 6. Ship it behind a flag, with measurement, so it can be kept or removed based on data.
 
 Hard rules:
+
 - Extend existing patterns. Never build a parallel system next to an existing one.
 - One mechanic or lever per change.
 - Never use the words "addictive", "hooked" or similar in code, copy or docs.
@@ -76,6 +101,7 @@ Score 0 to 3 with evidence (file paths, screens, flows). Levers 4 to 6 are the h
 | 6 | User-Owned Value | What does the user gain by staying, and can they take it with them? | Nothing accumulates, OR value is locked in | History, progress and preferences accumulate, are visible, and are exportable |
 
 Profile limits on levers 4 to 6:
+
 - A: lever 4 only as content variety (no random rewards); lever 5 honest end mandatory; lever 6 progress history visible to the parent.
 - C: lever 4 only as natural result variety (insight reveal); no rewards for volume or speed.
 - D, E: lever 4 not used beyond clear success feedback; lever 6 with full export, no barriers to leaving.
@@ -83,6 +109,7 @@ Profile limits on levers 4 to 6:
 ## 4. Mechanic specs (use only when the profile allows)
 
 ### 4.1 Forgiving streak (profile B only)
+
 - A day counts on the **minimum** core action (one puzzle, one lesson), separate from any daily goal. Duolingo reports that separating the streak from the daily goal raised learners on a 7+ day streak by over 40%.
 - Day boundaries use the user's IANA time zone, computed server-side (section 7.2).
 - Freezes: earned (for example 1 per 7 active days, max 2 stored), auto-applied, stored as ledger entries.
@@ -94,29 +121,35 @@ Profile limits on levers 4 to 6:
 - Edge cases: time zone changes, offline completion synced later, double submission, account merges, clock skew on device.
 
 ### 4.2 Skill rating (profile B; profile A as private progress only)
+
 - Elo or Glicko style rating per category or skill, with history for improvement charts.
 - For minors: never compared with other children.
 
 ### 4.3 Relative leagues (profile B, adults only)
+
 - Show the user's **neighborhood** (the few people just above and below), not only the global top. Studies comparing leaderboard designs found relative leaderboards produced more engagement and performance than absolute ones, and low ranks on absolute boards tend to demotivate.
 - Groups of roughly 20 to 30 users of similar level, friends, or a city cohort. Weekly reset.
 - Implementation hint: keep one ranking per league per week and archive it weekly.
 - Off switch in settings.
 
 ### 4.4 Daily fixed content (profiles B, C)
+
 - Same content for everyone on a given date and locale, so results are comparable and shareable.
 - Deterministic generation from a seed (date + locale), cached, and available offline where the app supports it.
 
 ### 4.5 Share card and designed ending (profiles B, C)
+
 - End screen: result, time or accuracy, personal best, compact spoiler-free share text or image. "Done" is the primary action.
 
 ### 4.6 Insight reveal with data-quality guardrails (profile C)
+
 - After contributing, show how others answered (distribution; segments only above a minimum sample size, for privacy and accuracy).
 - No rewards for answer count or speed.
 - Quality checks: do not rely on attention checks and speeding flags alone. Pew Research found that these two common checks miss most bogus respondents. Combine them with consistency checks (repeated or logically linked questions), answer-pattern analysis (straight-lining, implausible combinations), device or account signals, and per-user quality scores that weight or exclude data downstream.
 - Keep raw answers and quality flags separate, so cleaning rules can change and be re-run.
 
 ### 4.7 Mastery, retrieval and spacing (profile A; also profile B practice modes)
+
 - Skills unlock by demonstrated competence, not time spent.
 - Build practice on the best-supported learning techniques:
   - **Retrieval practice:** quiz the learner instead of re-showing content.
@@ -126,16 +159,22 @@ Profile limits on levers 4 to 6:
 - Parent dashboard: weekly progress, parent-set goals, reminders sent to the parent only.
 
 ### 4.8 Onboarding checklist (profiles B, C, D)
+
 - 3 to 5 real steps toward first value. Start partly complete only with steps already done. Disappears when complete.
 
 ### 4.9 Re-engagement (profiles B, C, D; parents only in A)
+
 - Prefer the user's own cues: a user-chosen reminder time, a resume card, a home-screen shortcut.
 - Use **temporal landmarks** for comeback messages (new week, new month, start of term): research on the fresh-start effect shows goal pursuit increases after such landmarks.
 - Notifications only when tied to the user's own activity or a reminder they chose. A field experiment with 17,500 retail app users found that more frequent non-personalized push notifications increased uninstalls and lowered open rates.
 - Server-side caps (for example `maxPushPerDay: 1`), quiet hours, and easy per-category opt-out.
 
-### 4.10 Onboarding and first session (all profiles; details in `references/onboarding-research.md`)
+### 4.10 Onboarding and first session (all profiles)
+
+Details: [references/onboarding-research.md](onboarding-research.md).
+
 Most new users are lost on day 1, so this is usually the highest-impact place to start.
+
 - **Value before account.** Open straight into the core action (profiles B, C) or a first real result with sample data or a template (profile D). Keep progress locally; offer an account to "save your progress" after the first success; soft prompts before any hard wall.
 - **No intro carousels.** Teach by doing: a first task that explains itself, plus contextual hints at the moment of need. Use a walkthrough only for genuinely novel interactions.
 - **Only essential questions before value**: those that change the first experience (level, goal, language). Ask the rest after the first success, and show how each answer was used. Track both completion and downstream conversion for any change in onboarding length.
@@ -169,16 +208,19 @@ Most new users are lost on day 1, so this is usually the highest-impact place to
 ## 7. Measurement and architecture
 
 ### 7.1 Event log (prerequisite)
+
 - If no analytics exists, add an append-only event store: `userId`, `type`, `payload`, `occurredAt` (UTC), `tz`, `appVersion`. If one exists, extend it.
 - Derive streaks, habit moments and cohorts from events, not only mutable counters, so rule changes can be replayed.
 - Suggested events (adapt names): `app_opened` (with `source`: direct, notification, share, shortcut), `core_action_started`, `core_action_completed`, `session_end_shown`, `session_continued_optin`, `suggestion_shown`, `suggestion_accepted`, `default_overridden`, `streak_extended`, `streak_frozen`, `streak_repaired`, `streak_broken`, `mechanic_disabled_by_user`, `export_requested`, `paywall_shown` (with prior core action count), `notification_sent`, `notification_opened`, `onboarding_step_viewed`, `onboarding_step_completed`, `first_core_action_completed`, `first_success_shown`, `signup_prompt_shown` (soft or hard), `signup_completed`, `plan_set`, `permission_soft_ask_shown`, `permission_system_prompt_result`, `install_prompt_shown`, `install_completed`.
 
 ### 7.2 Time zones
+
 - Store the user's IANA zone. Never hardcode offsets and never assume an offset stays fixed.
 - Keep the runtime's time zone data current. Governments change UTC offsets and daylight saving rules, sometimes at short notice. Systems with outdated tzdata will compute wrong local days.
 - Compute "local day" server-side from `occurredAt` plus the stored zone.
 
 ### 7.3 Metrics
+
 - D1, D7, D30, D60, D90 retention by signup cohort.
 - Onboarding funnel drop-off per step; time to first value (median seconds from first open to first success); activation rate; signup rate after first success.
 - Share of opens that are direct (no notification): health of the Itch.
@@ -190,10 +232,12 @@ Most new users are lost on day 1, so this is usually the highest-impact place to
 - Profile C: quality-flag rate and its trend.
 
 ### 7.4 Flags and experiments
+
 - Every new mechanic behind a flag; deterministic bucketing (hash of userId + experiment key).
 - At low traffic, A/B tests will not reach significance quickly. Prefer before/after cohort comparison plus qualitative feedback.
 
 ### 7.5 Policy configuration
+
 - One server-side policy object per app: `maxPushPerDay`, `quietHours`, `minorMode`, `enabledMechanics`, `userCanDisable` (always true for engagement mechanics).
 - `minorMode` disables streaks, leaderboards, push to the minor, random rewards, paid virtual currency, autoplay and infinite feeds.
 - The notification service enforces policy; UI code never decides alone.
@@ -212,7 +256,7 @@ Most new users are lost on day 1, so this is usually the highest-impact place to
 
 ## 9. Proposal template (required before coding)
 
-```
+```text
 Project profile: <A/B/C/D/E> (reason)  | minorMode needed: <yes/no>
 Itch sentence: "Users open this when they feel ___."
 Core action: <...>
@@ -267,6 +311,7 @@ Explicitly not doing (and why):
 ## 11. Evidence notes (what is verified, for copy and docs)
 
 Safe to rely on as design reasoning (do not paste numbers into UI copy):
+
 - Defaults strongly change behavior (Johnson and Goldstein, Science, 2003).
 - Broken streaks reduce continuation; repair options soften the effect (Silverman and Barasch, Journal of Consumer Research, 2023).
 - Fresh-start effect after temporal landmarks (Dai, Milkman and Riis, Management Science, 2014).
@@ -289,28 +334,28 @@ Not verified, do not reuse: specific statistics attributed to the source YouTube
 
 ## Sources
 
-- Onboarding evidence and sources in full: `references/onboarding-research.md`
-- Andersen et al., tutorials study: https://grail.cs.washington.edu/projects/game-abtesting/chi2012/chi2012.pdf
-- Nielsen Norman Group, mobile tutorials: https://www.nngroup.com/articles/mobile-tutorials/
-- Gollwitzer and Sheeran, implementation intentions: https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f
-- Nunes and Drèze, endowed progress: https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html
-- Duolingo delayed sign-up: https://review.firstround.com/the-tenets-of-a-b-testing-from-duolingos-master-growth-hacker
-- Everlove onboarding experiment: https://www.revenuecat.com/blog/growth/everlove-onboarding-experiment
-- WebKit, web push for Home Screen web apps: https://webkit.org/?p=13878
-- COPPA rule text: https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312
-- Duolingo, streak changes: https://blog.duolingo.com/improving-the-streak
-- Silverman and Barasch, broken streaks: https://www.colorado.edu/business/faculty-research/2023/04/19/or-track-how-broken-streaks-affect-consumer-decisions
-- Dai, Milkman and Riis, fresh start effect: https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf
-- Lally et al., habit formation: https://www.ucl.ac.uk/epidemiology-health-care/research/behavioural-science-health/research/healthy-habits/science-of-habits
-- Relative vs absolute leaderboards: https://hub.hku.hk/bitstream/10722/368255/1/content.pdf
-- Leaderboard position effects: https://www.emerald.com/insight/content/doi/10.1108/intr-12-2021-0897/full/html
-- Spaced and retrieval practice in mathematics (meta-analysis): https://eric.ed.gov/?id=EJ1478558
-- Interleaving and spacing overview: https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551
-- Practice testing meta-analysis (Adesope et al.): https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/
-- Push notification frequency experiment: https://doaj.org/article/32f944560a3f4051b62e902b2300f23b
-- Pew Research, survey quality checks: https://www.pewresearch.org/methods/2020/02/18/two-common-checks-fail-to-catch-most-bogus-cases/
-- EU guidelines on protection of minors (DSA): https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors
-- EU TikTok preliminary findings: https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
-- Digital Fairness Act proposal (Parliament tracker): https://www.europarl.europa.eu/legislative-train/package-consumer-package/file-digital-fairness-act
-- Digital Fairness Act analysis: https://www.osborneclarke.com/insights/proposed-eu-digital-fairness-act-targets-addictive-design-dark-patterns-and-unfair
-- EU KIDS Act: https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en
+- Onboarding evidence and sources in full: [references/onboarding-research.md](onboarding-research.md)
+- [Andersen et al., tutorials study](https://grail.cs.washington.edu/projects/game-abtesting/chi2012/chi2012.pdf)
+- [Nielsen Norman Group, mobile tutorials](https://www.nngroup.com/articles/mobile-tutorials/)
+- [Gollwitzer and Sheeran, implementation intentions](https://kops.uni-konstanz.de/entities/publication/2e749bfb-8533-437c-8203-7e788c910c5f)
+- [Nunes and Drèze, endowed progress](https://ideas.repec.org/a/oup/jconrs/v32y2006i4p504-512.html)
+- [Duolingo delayed sign-up](https://review.firstround.com/the-tenets-of-a-b-testing-from-duolingos-master-growth-hacker)
+- [Everlove onboarding experiment](https://www.revenuecat.com/blog/growth/everlove-onboarding-experiment)
+- [WebKit, web push for Home Screen web apps](https://webkit.org/?p=13878)
+- [COPPA rule text](https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-312)
+- [Duolingo, streak changes](https://blog.duolingo.com/improving-the-streak)
+- [Silverman and Barasch, broken streaks](https://www.colorado.edu/business/faculty-research/2023/04/19/or-track-how-broken-streaks-affect-consumer-decisions)
+- [Dai, Milkman and Riis, fresh start effect](https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf)
+- [Lally et al., habit formation](https://www.ucl.ac.uk/epidemiology-health-care/research/behavioural-science-health/research/healthy-habits/science-of-habits)
+- [Relative vs absolute leaderboards](https://hub.hku.hk/bitstream/10722/368255/1/content.pdf)
+- [Leaderboard position effects](https://www.emerald.com/insight/content/doi/10.1108/intr-12-2021-0897/full/html)
+- [Spaced and retrieval practice in mathematics (meta-analysis)](https://eric.ed.gov/?id=EJ1478558)
+- [Interleaving and spacing overview](https://pmc.ncbi.nlm.nih.gov/articles/PMC10950551)
+- [Practice testing meta-analysis (Adesope et al.)](https://education.wsu.edu/documents/2018/01/rethinking-use-tests.pdf/)
+- [Push notification frequency experiment](https://doaj.org/article/32f944560a3f4051b62e902b2300f23b)
+- [Pew Research, survey quality checks](https://www.pewresearch.org/methods/2020/02/18/two-common-checks-fail-to-catch-most-bogus-cases/)
+- [EU guidelines on protection of minors (DSA)](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-protection-minors)
+- [EU TikTok preliminary findings](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act)
+- [Digital Fairness Act proposal (Parliament tracker)](https://www.europarl.europa.eu/legislative-train/package-consumer-package/file-digital-fairness-act)
+- [Digital Fairness Act analysis](https://www.osborneclarke.com/insights/proposed-eu-digital-fairness-act-targets-addictive-design-dark-patterns-and-unfair)
+- [EU KIDS Act](https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en)

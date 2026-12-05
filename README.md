@@ -21,20 +21,20 @@ Most retention advice says to add a streak and send more notifications. This pla
 
 ## Install
 
-**Skills CLI**
+### Skills CLI
 
 ```bash
 npx skills add tajalaoui/app-retention-playbook
 ```
 
-**Claude Code**
+### Claude Code
 
-```
+```text
 /plugin marketplace add tajalaoui/app-retention-playbook
 /plugin install app-retention-playbook@app-retention-playbook
 ```
 
-**Claude app**
+### Claude app
 
 Download this repository, zip the `skills/app-retention-playbook` folder and upload the zip as a skill.
 

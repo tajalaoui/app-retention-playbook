@@ -11,10 +11,10 @@ Helps improve how apps get users to first value and bring them back, without man
 
 | File | Read when |
 |---|---|
-| `references/engagement-playbook.md` | Any implementation work in a codebase, any audit, any proposal. This is the rulebook: project profiles, six-lever audit, mechanic specs, onboarding rules, measurement, compliance map, proposal template, anti-patterns, verified evidence. |
-| `references/onboarding-research.md` | Onboarding, sign-up flow, first session, activation, permission or install prompts, parent/child onboarding, or when the user asks for the evidence behind onboarding advice. |
-| `references/engagement-research.md` | Strategy questions, per-app recommendations, the research and regulation behind streaks, rewards, leaderboards, notifications, learning design. |
-| `references/six-levers-report.md` | The user mentions the six levers (Itch, Lazy Thumb, Paved Path, Slot Machine, Bottomless Pit, Piggy Bank), habit loops, or "addictive" design frameworks. |
+| [references/engagement-playbook.md](references/engagement-playbook.md) | Any implementation work in a codebase, any audit, any proposal. This is the rulebook: project profiles, six-lever audit, mechanic specs, onboarding rules, measurement, compliance map, proposal template, anti-patterns, verified evidence. |
+| [references/onboarding-research.md](references/onboarding-research.md) | Onboarding, sign-up flow, first session, activation, permission or install prompts, parent/child onboarding, or when the user asks for the evidence behind onboarding advice. |
+| [references/engagement-research.md](references/engagement-research.md) | Strategy questions, per-app recommendations, the research and regulation behind streaks, rewards, leaderboards, notifications, learning design. |
+| [references/six-levers-report.md](references/six-levers-report.md) | The user mentions the six levers (Itch, Lazy Thumb, Paved Path, Slot Machine, Bottomless Pit, Piggy Bank), habit loops, or "addictive" design frameworks. |
 
 ## Workflow for work in a codebase
 

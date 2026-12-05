@@ -1,8 +1,19 @@
 # Report: "How to design an app SO addictive people cant stop using it" (App Breakdown)
 
-Video: https://www.youtube.com/watch?v=NHIq3HnokOI
-Checked December 2026 (section 7 adds later regulation and research)
-Companion document for coding agents: `references/engagement-playbook.md`
+- Video: [youtube.com/watch?v=NHIq3HnokOI](https://www.youtube.com/watch?v=NHIq3HnokOI)
+- Checked December 2026 (section 7 adds later regulation and research)
+- Companion document for coding agents: [references/engagement-playbook.md](engagement-playbook.md)
+
+## Contents
+
+- [1. Summary](#1-summary)
+- [2. Sourcing and limits](#2-sourcing-and-limits)
+- [3. The six levers, one by one](#3-the-six-levers-one-by-one)
+- [4. The "habit moment" and monetization](#4-the-habit-moment-and-monetization)
+- [5. Critique of the framework as a whole](#5-critique-of-the-framework-as-a-whole)
+- [6. How to apply it (any project)](#6-how-to-apply-it-any-project)
+- [7. Additional regulation and research (December 2026)](#7-additional-regulation-and-research-december-2026)
+- [Sources](#sources)
 
 ## 1. Summary
 
@@ -89,6 +100,7 @@ Time is split almost evenly across the six levers, with the most on The Itch. Th
 **Where it goes wrong:** this lever is the most dangerous one. Random rewards are the core mechanic of gambling, EU guidance on protecting minors (under 18) under the DSA tells platforms to avoid intermittent or random rewards, and paid random rewards (loot boxes) are restricted or under scrutiny in several countries. The EU Digital Fairness Act proposal (November 2026) would require loot boxes to disclose rewards and probabilities, give users a way to disable them, and bar them for children. It also lists "rewards or penalties for engaging more often" (which covers streaks) among features users must be able to switch off.
 
 **Healthy version:** variety in **content**, not randomness in **rewards**:
+
 - Genuinely different content each day (new puzzle types, new questions, new insights).
 - Results that are naturally unknown (how others answered, your new personal best).
 - Dependable feedback that the action succeeded, plus occasional bonus content.
@@ -105,6 +117,7 @@ Time is split almost evenly across the six levers, with the most on The Itch. Th
 The EU Digital Fairness Act proposal goes further and covers all consumer-facing businesses, not only large platforms: users would need easy tools to switch off autoplay, endless consumption without regular chances to reconsider, and notifications not tied to their own activity, and these features should not be available to minors at all.
 
 **Healthy version (reverse it):**
+
 - Dead ends are bad: errors and empty states must offer a way forward. Keep that part.
 - But a finished session needs an **honest end**: "Done for today", a summary, what comes next tomorrow.
 - Continuation is voluntary and explicit ("Want one more?"), never automatic.
@@ -134,12 +147,14 @@ Implementations that build on this framework define a **habit moment**: the coun
 
 ## 5. Critique of the framework as a whole
 
-**Strengths**
+### Strengths
+
 - Simple, memorable, and ordered correctly (need, then ease, then defaults, then retention).
 - The first phase is close to universally good UX.
 - Gives teams a shared vocabulary for auditing an app.
 
-**Weaknesses**
+### Weaknesses
+
 - **No outcome check.** Nothing asks whether the user is better off. Engagement becomes the goal instead of a signal.
 - **The "addictive" framing is now a liability**, legally in the EU and reputationally everywhere, particularly for children's products.
 - **No context sensitivity.** The same six levers are presented for every app; they fit a daily game, not a visa assistant or an invoicing tool.
@@ -157,41 +172,42 @@ Implementations that build on this framework define a **habit moment**: the coun
 5. Give every session an honest end; keep forward paths only from errors and empty states.
 6. Turn lock-in into user-owned accumulated value with export.
 7. Define and measure the habit moment; put monetization after it.
-8. Apply stricter rules for minors (under 18), high-stakes and B2B products (see `references/engagement-playbook.md`).
+8. Apply stricter rules for minors (under 18), high-stakes and B2B products (see [references/engagement-playbook.md](engagement-playbook.md)).
 9. Give adults an off switch for every engagement mechanic (streaks, leagues, reminders).
 
 ## 7. Additional regulation and research (December 2026)
 
-**Regulation**
+### Regulation
+
 - **EU Digital Fairness Act**, proposed 11 November 2026 (not yet law; 12 months to comply after adoption). Targets addictive design across all consumer-facing businesses: user switch-off tools for compulsive-use features, these features unavailable to minors, ten blacklisted dark patterns, loot-box disclosure and a ban for children, fines up to 6% of worldwide turnover. Directly relevant to levers 4 and 5.
 - **EU KIDS Act**, proposed September 2026: safety by design for services used by minors, age assurance, parent-managed accounts, and the burden of proof on providers.
 - **Local data-protection law:** check each market; some require declaring processing before it starts and prior consent for direct marketing.
 
-**Research that sharpens the levers**
+### Research that sharpens the levers
+
 - **Broken streaks** (Silverman and Barasch, 2023): highlighted intact streaks raise continued engagement, broken ones lower it, and the drop is smaller when people can repair the streak. Applies to lever 6: show progress that is never lost.
 - **Fresh-start effect** (Dai, Milkman and Riis, 2014): goal pursuit rises after temporal landmarks such as a new week or month. A healthy alternative to manufactured itches for comeback messages (lever 1).
 - **Notification frequency**: a field experiment with 17,500 app users found more frequent non-personalized push notifications increased uninstalls and lowered open rates. Supports building the Itch over relying on notifications.
 - **Relative leaderboards**: comparing users with neighbors in the ranking produced more engagement and performance than absolute rankings in an online-class study. A better form of social reward than global ranks.
 
-
 ## Sources
 
-- Video page: https://www.youtube.com/watch?v=NHIq3HnokOI
-- Lever guiding questions (developer implementation): https://github.com/ratul0/habit-forming-apps
-- Phase structure and responsible-design framing: https://github.com/VEMUC002/sticky
-- Video attribution and per-lever ethics verdict: https://github.com/mrasoahaingo/appforge
-- Ethical reinterpretation of the six patterns: https://github.com/nomandhoni-cs/app-retention
-- Johnson and Goldstein, Do Defaults Save Lives? (Science, 2003): https://www.scribd.com/doc/184023636/Do-Defaults-Save-Lives
-- Johnson and Goldstein experiment summary: https://journalofethics.ama-assn.org/article/does-how-we-ask-organs-determine-whether-people-decide-donate/2005-09
-- Opt-out defaults crowding out related behavior (PNAS Nexus): https://academic.oup.com/pnasnexus/article/4/10/pgaf311/8303887
-- European Commission, TikTok addictive design preliminary findings: https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act
-- Law Society Gazette on required design changes: https://www.lawsociety.ie/gazette/top-stories/2026/feb/eu-urges-tiktok-to-change-addictive-design/
-- Infinite scroll and regret research: https://arxiv.org/html/2407.18803v3
-- Aza Raskin on infinite scroll: https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation
-- Digital Fairness Act analysis: https://www.osborneclarke.com/insights/proposed-eu-digital-fairness-act-targets-addictive-design-dark-patterns-and-unfair
-- EU KIDS Act: https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en
-- Broken streaks research: https://www.colorado.edu/business/faculty-research/2023/04/19/or-track-how-broken-streaks-affect-consumer-decisions
-- Fresh start effect: https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf
-- Habit formation (Lally et al.): https://www.ucl.ac.uk/epidemiology-health-care/research/behavioural-science-health/research/healthy-habits/science-of-habits
-- Push notification frequency experiment: https://doaj.org/article/32f944560a3f4051b62e902b2300f23b
-- Relative vs absolute leaderboards: https://hub.hku.hk/bitstream/10722/368255/1/content.pdf
+- [Video page](https://www.youtube.com/watch?v=NHIq3HnokOI)
+- [Lever guiding questions (developer implementation)](https://github.com/ratul0/habit-forming-apps)
+- [Phase structure and responsible-design framing](https://github.com/VEMUC002/sticky)
+- [Video attribution and per-lever ethics verdict](https://github.com/mrasoahaingo/appforge)
+- [Ethical reinterpretation of the six patterns](https://github.com/nomandhoni-cs/app-retention)
+- [Johnson and Goldstein, Do Defaults Save Lives? (Science, 2003)](https://www.scribd.com/doc/184023636/Do-Defaults-Save-Lives)
+- [Johnson and Goldstein experiment summary](https://journalofethics.ama-assn.org/article/does-how-we-ask-organs-determine-whether-people-decide-donate/2005-09)
+- [Opt-out defaults crowding out related behavior (PNAS Nexus)](https://academic.oup.com/pnasnexus/article/4/10/pgaf311/8303887)
+- [European Commission, TikTok addictive design preliminary findings](https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-tiktoks-addictive-design-breach-digital-services-act)
+- [Law Society Gazette on required design changes](https://www.lawsociety.ie/gazette/top-stories/2026/feb/eu-urges-tiktok-to-change-addictive-design/)
+- [Infinite scroll and regret research](https://arxiv.org/html/2407.18803v3)
+- [Aza Raskin on infinite scroll](https://www.npr.org/2026/04/07/nx-s1-5775917/why-infinite-scrolls-inventor-wants-to-kill-his-creation)
+- [Digital Fairness Act analysis](https://www.osborneclarke.com/insights/proposed-eu-digital-fairness-act-targets-addictive-design-dark-patterns-and-unfair)
+- [EU KIDS Act](https://commission.europa.eu/news-and-media/news/eu-kids-act-helping-children-navigate-safer-online-world-2026-09-17_en)
+- [Broken streaks research](https://www.colorado.edu/business/faculty-research/2023/04/19/or-track-how-broken-streaks-affect-consumer-decisions)
+- [Fresh start effect](https://faculty.wharton.upenn.edu/wp-content/uploads/2014/06/Dai_Fresh_Start_2014_Mgmt_Sci.pdf)
+- [Habit formation (Lally et al.)](https://www.ucl.ac.uk/epidemiology-health-care/research/behavioural-science-health/research/healthy-habits/science-of-habits)
+- [Push notification frequency experiment](https://doaj.org/article/32f944560a3f4051b62e902b2300f23b)
+- [Relative vs absolute leaderboards](https://hub.hku.hk/bitstream/10722/368255/1/content.pdf)
